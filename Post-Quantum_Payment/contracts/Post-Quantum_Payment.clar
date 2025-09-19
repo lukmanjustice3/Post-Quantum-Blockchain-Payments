@@ -183,7 +183,6 @@
                 (> (len signature) u0)
                 (> (len message) u0))
             false)))
-
 ;; Add quantum validator
 (define-public (add-quantum-validator (validator principal))
     (if (is-eq tx-sender CONTRACT_OWNER)
