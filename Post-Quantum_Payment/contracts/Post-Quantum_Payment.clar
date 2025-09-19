@@ -158,7 +158,6 @@
                         (ok true))))
                 ERR_PAYMENT_ALREADY_CONFIRMED))
         ERR_UNAUTHORIZED)))
-
 ;; Finalize confirmed payment
 (define-private (finalize-payment (payment-id uint))
     (let ((payment-data (unwrap-panic (map-get? payments payment-id))))
