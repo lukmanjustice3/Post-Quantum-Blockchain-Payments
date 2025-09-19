@@ -75,7 +75,6 @@
                 (+ (default-to u0 (map-get? user-balances tx-sender)) amount))
             (ok true))
         ERR_INVALID_AMOUNT))
-
 ;; Create quantum-resistant payment
 (define-public (create-quantum-payment
     (recipient principal)
