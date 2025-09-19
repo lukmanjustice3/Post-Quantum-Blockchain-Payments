@@ -125,7 +125,6 @@
         (if (< sender-balance amount)
             ERR_INSUFFICIENT_BALANCE
             ERR_QUANTUM_KEY_INVALID))))
-
 ;; Confirm payment using quantum validation
 (define-public (confirm-payment (payment-id uint))
     (let (
