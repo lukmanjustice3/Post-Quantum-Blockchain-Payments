@@ -171,7 +171,6 @@
                    (get amount payment-data)))
             
             (ok true))))
-
 ;; Verify quantum signature (simplified - in real implementation would use actual crypto)
 (define-private (verify-quantum-signature 
     (signer principal) 
