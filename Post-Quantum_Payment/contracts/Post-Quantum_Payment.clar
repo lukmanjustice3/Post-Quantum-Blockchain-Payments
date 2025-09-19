@@ -67,7 +67,6 @@
                 })
                 (ok true))
             ERR_QUANTUM_KEY_INVALID)))
-
 ;; Deposit funds to user balance
 (define-public (deposit (amount uint))
     (if (> amount u0)
